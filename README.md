@@ -28,6 +28,7 @@ DSA Problems along with their solution.
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/yashdeep-dhakad/Leetcode/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/yashdeep-dhakad/Leetcode/tree/master/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/yashdeep-dhakad/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/yashdeep-dhakad/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/yashdeep-dhakad/Leetcode/tree/master/0268-missing-number) |
@@ -37,6 +38,7 @@ DSA Problems along with their solution.
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/yashdeep-dhakad/Leetcode/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/yashdeep-dhakad/Leetcode/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/yashdeep-dhakad/Leetcode/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/yashdeep-dhakad/Leetcode/tree/master/0509-fibonacci-number) |
 ## Dynamic Programming
@@ -150,4 +152,8 @@ DSA Problems along with their solution.
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/yashdeep-dhakad/Leetcode/tree/master/0169-majority-element) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/yashdeep-dhakad/Leetcode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
